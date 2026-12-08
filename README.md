@@ -51,43 +51,6 @@ The following graphs are explored in this project:
 - Correlation Heatmap
 - Line Plot
 
-## Project Structure
-
-```text
-hospital-data-eda/
-│
-├── dataset/
-├── notebooks/
-│   └── hospital_eda.ipynb
-├── visualizations/
-├── README.md
-└── requirements.txt
-```
-
-## How to Run
-
-Clone the repository:
-
-```bash
-git clone https://github.com/<username>/hospital-data-eda.git
-```
-
-Install the required libraries:
-
-```bash
-pip install -r requirements.txt
-```
-
-Launch Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-Open the notebook and run the cells to view the analysis.
-
-## Status
-
-In Progress
+## Note:
 
 This project is part of my Machine Learning coursework and is focused on learning data cleaning and exploratory data analysis using Python.
